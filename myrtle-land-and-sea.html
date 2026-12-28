@@ -142,13 +142,56 @@ footer{margin-top:50px;font-size:12.5px;color:var(--muted);text-align:center}
 .olist small{display:block;font-weight:400;color:var(--muted);font-size:12px;margin-top:2px}
 @media (max-width:700px){.olist{grid-template-columns:1fr}}
 </style>
-</head>
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet"><style>
+.tabs{display:flex;align-items:center}.tabs[hidden]{display:none}.tabs-in{flex:1;min-width:0;width:100%}
+.sd-open{flex:none;margin:8px 16px 8px 0;display:inline-flex;align-items:center;gap:8px;background:#143fe7;color:#fff;border:0;border-radius:99px;padding:10px 16px;font:700 13.5px Poppins,system-ui,sans-serif;cursor:pointer}
+.sd-over{position:fixed;inset:0;z-index:90;background:rgba(10,14,25,.65);display:flex;justify-content:center;align-items:flex-start;padding:16px 10px 0}
+.sd-box{position:relative;width:100%;max-width:520px;max-height:100%;overflow-y:auto;background:#fff;color:#14161c;border-radius:20px 20px 0 0;padding:44px 40px 28px;font-family:Poppins,system-ui,sans-serif}
+.sd-box h2{color:#0b193a;font-size:20px;font-weight:700;margin:0 0 18px}.sd-box p{margin:0 0 12px}
+.sd-lead{font-size:13.5px}.sd-sign{font-size:12px}
+.sd-sign button{background:none;border:0;padding:0;margin-left:4px;color:inherit;font:700 12px Poppins,system-ui,sans-serif;text-decoration:underline;cursor:pointer}
+.sd-x{position:absolute;top:14px;right:18px;background:none;border:0;color:#14161c;font-size:28px;line-height:1;cursor:pointer}
+.sd-two{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-bottom:16px}
+.sd-two label{display:block;font-size:11.5px;font-weight:700}
+.sd-box input[type=text],.sd-box input[type=email],.sd-box textarea{width:100%;background:#fff;border:1px solid #d5d9e4;border-radius:10px;color:#14161c;font:400 12.5px Poppins,system-ui,sans-serif;padding:11px 13px;margin-top:4px}
+.sd-box ::placeholder{color:#8b90a0}
+.sd-q{background:#fff;border:1px solid #e3e6ee;border-radius:10px;box-shadow:0 1px 4px rgba(20,30,60,.07);margin-bottom:13px}
+.sd-h{width:100%;display:flex;justify-content:space-between;align-items:center;gap:12px;text-align:left;background:none;border:0;color:#14161c;font:600 14.5px Poppins,system-ui,sans-serif;padding:18px 16px;cursor:pointer}
+.sd-h em{font:400 11.5px Poppins,system-ui,sans-serif;font-style:normal;color:#5b6275}
+.sd-h[aria-expanded=true] em{visibility:hidden}
+.sd-b{padding:0 16px 22px}.sd-b p{font-size:11.5px;color:#5b6275;margin-top:-8px}
+.sd-chips{display:flex;flex-wrap:wrap;gap:6px}
+.sd-chip{background:none;border:1px solid #d5d9e4;border-radius:99px;color:#14161c;font:600 12.5px Poppins,system-ui,sans-serif;padding:10px 15px;cursor:pointer}
+.sd-chip[aria-pressed=true]{background:#143fe7;border-color:#143fe7;color:#fff}
+.sd-vals{display:flex;justify-content:space-between;color:#5b6275;font-size:12.5px;padding:8px 4px 6px}
+.sd-range{position:relative;height:24px}
+.sd-range:before,.sd-range i{content:"";position:absolute;top:10px;height:4px;border-radius:4px}
+.sd-range:before{left:0;right:0;background:#e3e6ee}.sd-range i{background:#143fe7;left:0;right:0}
+.sd-range input{position:absolute;inset:0;width:100%;margin:0;background:none;-webkit-appearance:none;appearance:none;pointer-events:none}
+.sd-range input::-webkit-slider-thumb{-webkit-appearance:none;width:22px;height:22px;border-radius:50%;background:#143fe7;pointer-events:auto;cursor:pointer}
+.sd-range input::-moz-range-thumb{width:22px;height:22px;border:0;border-radius:50%;background:#143fe7;pointer-events:auto;cursor:pointer}
+.sd-cal{background:#f5f6fa;border-radius:10px;padding:12px 8px 14px;margin-top:8px}
+.sd-ch{display:flex;justify-content:space-between;align-items:center;font-size:13px}
+.sd-ch button{background:none;border:0;color:#14161c;font-size:22px;cursor:pointer;padding:0 8px}.sd-ch button:disabled{opacity:.3;cursor:default}
+.sd-grid{display:grid;grid-template-columns:repeat(7,1fr);text-align:center;row-gap:4px;margin-top:8px}
+.sd-grid span{font-size:10.5px;color:#5b6275}
+.sd-grid button{background:none;border:0;color:#14161c;font:600 12.5px Poppins,system-ui,sans-serif;padding:8px 0;border-radius:8px;cursor:pointer}
+.sd-grid button:disabled{color:#b4b9c6;cursor:default}
+.sd-grid button.in{background:#e4eaff}.sd-grid button.end{background:#143fe7;color:#fff}
+.sd-search{display:flex;align-items:center;gap:8px;background:#fff;border:1px solid #d5d9e4;border-radius:10px;padding:0 13px;color:#5b6275}
+.sd-box .sd-search input{border:0;background:none;margin:0;padding:11px 0;outline:0}
+.sd-box textarea{min-height:104px;resize:vertical}
+.sd-count{text-align:right;font-size:11px;font-weight:700;margin-top:4px}
+.sd-msg{display:none;font-size:12.5px;background:#eef4ff;border-radius:10px;padding:10px 13px}.sd-msg.on{display:block}
+.sd-send{width:100%;background:#143fe7;color:#fff;border:0;border-radius:99px;padding:13px;margin-top:6px;font:700 13.5px Poppins,system-ui,sans-serif;cursor:pointer}
+@media(max-width:560px){.sd-box{padding:40px 16px 22px}.sd-two{grid-template-columns:1fr}.sd-open{margin-right:10px;padding:9px 11px;font-size:12.5px}}
+</style></head>
 <body>
 <div class="mock"><b>Sample preview.</b> This is how a guest sees your planner. Scroll to the bottom to send us changes.</div>
 <nav class="tabs" id="maintabs" aria-label="Sections"><div class="tabs-in">
-<a href="#overview" class="on">Overview</a><a href="#steps">Steps</a><a href="#duration">Duration</a><a href="#location">Location</a><a href="#plan">Plan my trip</a><a href="#update" class="cta">Update planner</a>
-</div></nav>
-<nav class="tabs" id="ptabs" aria-label="Product sections" hidden><div class="tabs-in"><a href="#" class="on" onclick="window.scrollTo(0,0);return false">Overview</a><a href="#" id="pv-tab-dur" onclick="document.getElementById('pv-duration').scrollIntoView();return false">Duration</a></div></nav>
+<a href="#overview" class="on">Overview</a><a href="#steps">Steps</a><a href="#duration">Duration</a><a href="#location">Location</a><a href="#update" class="cta">Update planner</a>
+</div><button type="button" class="sd-open" data-share><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.6 2.7-5.6 6-5.6s6 2 6 5.6M16 5.2a3 3 0 0 1 0 5.8M17.5 14.6c2.2.6 3.5 2.5 3.5 5.4"/></svg>Share details</button></nav>
+<nav class="tabs" id="ptabs" aria-label="Product sections" hidden><div class="tabs-in"><a href="#" class="on" onclick="window.scrollTo(0,0);return false">Overview</a><a href="#" id="pv-tab-dur" onclick="document.getElementById('pv-duration').scrollIntoView();return false">Duration</a></div><button type="button" class="sd-open" data-share><svg viewBox="0 0 24 24" width="17" height="17" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.6 2.7-5.6 6-5.6s6 2 6 5.6M16 5.2a3 3 0 0 1 0 5.8M17.5 14.6c2.2.6 3.5 2.5 3.5 5.4"/></svg>Share details</button></nav>
 <main>
 <div id="planner">
 <section id="overview" style="margin-top:0">
@@ -189,31 +232,6 @@ footer{margin-top:50px;font-size:12.5px;color:var(--muted);text-align:center}
 </svg>
 </div>
 <p class="note">2: Fire luau dinner, Myrtle Beach. 3: Race car simulator, Surfside Beach. The live guide uses a Google map.</p>
-</section>
-
-<section id="plan">
-<div class="formwrap">
-<span class="formtag">Sample guest form</span>
-<h2>Plan your trip</h2>
-<p class="sub">Guests answer a few quick questions so the planner fits their group. Mercan adds these fields to your planner, and the exact fields may change.</p>
-<form id="guest" novalidate>
-<div class="row">
-<div class="field"><label class="f" for="n">Name</label><input id="n" type="text" placeholder="Your name" autocomplete="off"></div>
-<div class="field"><label class="f" for="e">Email</label><input id="e" type="email" placeholder="you@email.com" autocomplete="off"></div>
-</div>
-<div class="field"><span class="lab">How many guests?</span><div class="chips" data-single>
-<button type="button" class="chip" aria-pressed="false">Just one person</button><button type="button" class="chip" aria-pressed="true">2-5 people</button><button type="button" class="chip" aria-pressed="false">6-10 people</button><button type="button" class="chip" aria-pressed="false">11+ people</button></div></div>
-<div class="field"><span class="lab">Guest ages</span><p class="hint">Pick all that apply.</p><div class="chips" data-multi>
-<button type="button" class="chip" aria-pressed="false">0-6</button><button type="button" class="chip" aria-pressed="true">7-12</button><button type="button" class="chip" aria-pressed="false">13-18</button><button type="button" class="chip" aria-pressed="false">19-34</button><button type="button" class="chip" aria-pressed="true">35-54</button><button type="button" class="chip" aria-pressed="false">55+</button></div></div>
-<div class="row">
-<div class="field"><label class="f" for="d">Stay dates</label><input id="d" type="date"></div>
-<div class="field"><label class="f" for="p">Vacation property</label><input id="p" type="text" placeholder="Property name or address" autocomplete="off"></div>
-</div>
-<div class="field"><label class="f" for="x">Anything we should know?</label><textarea id="x" placeholder="Allergies, mobility needs, special occasions"></textarea></div>
-<button class="btn" type="submit">Build my planner</button>
-<div class="sent" id="sent" role="status">This is a sample. Nothing is sent from this page.</div>
-</form>
-</div>
 </section>
 
 <section id="update">
@@ -261,7 +279,7 @@ footer{margin-top:50px;font-size:12.5px;color:var(--muted);text-align:center}
  var planner=$('planner'),product=$('product'),mainTabs=$('maintabs'),pTabs=$('ptabs'),openIdx=-1;
  sel('[data-single] .chip').forEach(function(c){c.addEventListener('click',function(){sel('.chip',c.parentNode).forEach(function(o){o.setAttribute('aria-pressed','false');});c.setAttribute('aria-pressed','true');});});
  sel('[data-multi] .chip').forEach(function(c){c.addEventListener('click',function(){c.setAttribute('aria-pressed',c.getAttribute('aria-pressed')==='true'?'false':'true');});});
- $('guest').addEventListener('submit',function(ev){ev.preventDefault();$('sent').classList.add('show');});
+ 
  sel('.more').forEach(function(b,i){b.addEventListener('click',function(ev){ev.preventDefault();openStep(i);});});
  var toast=$('toast'),tt;
  sel('[data-toast]').forEach(function(b){b.addEventListener('click',function(){toast.textContent=b.getAttribute('data-toast');toast.classList.add('show');clearTimeout(tt);tt=setTimeout(function(){toast.classList.remove('show');},4000);});});
@@ -312,5 +330,48 @@ footer{margin-top:50px;font-size:12.5px;color:var(--muted);text-align:center}
  spy();
 })();
 </script>
-</body>
+<div class="sd-over" id="sd" hidden><div class="sd-box" role="dialog" aria-modal="true" aria-labelledby="sd-t">
+<button type="button" class="sd-x" aria-label="Close">&times;</button>
+<h2 id="sd-t">Share your details with Explorabout</h2>
+<p class="sd-lead">Explorabout will get your answers by email and reply to you there.</p>
+<p class="sd-sign">Have an account? <button type="button" id="sd-signin">Sign in instead</button></p>
+<form id="sd-form" novalidate>
+<div class="sd-two"><label>Your name<input type="text" placeholder="First and last name" autocomplete="off"></label><label>Your email<input type="email" placeholder="you@email.com" autocomplete="off"></label></div>
+<div class="sd-q"><button type="button" class="sd-h" aria-expanded="false"><span>Who’s doing this with you?</span><em>Select</em></button><div class="sd-b" hidden><div class="sd-chips" data-single><button type="button" class="sd-chip" aria-pressed="false">An individual</button><button type="button" class="sd-chip" aria-pressed="false">A couple</button><button type="button" class="sd-chip" aria-pressed="false">Family</button><button type="button" class="sd-chip" aria-pressed="false">Friends</button><button type="button" class="sd-chip" aria-pressed="false">Colleagues</button></div></div></div><div class="sd-q"><button type="button" class="sd-h" aria-expanded="false"><span>How many people will this involve?</span><em>Select</em></button><div class="sd-b" hidden><div class="sd-chips" data-single><button type="button" class="sd-chip" aria-pressed="false">Just one person</button><button type="button" class="sd-chip" aria-pressed="false">2-5 people</button><button type="button" class="sd-chip" aria-pressed="false">6-10 people</button><button type="button" class="sd-chip" aria-pressed="false">11+ people</button></div></div></div><div class="sd-q"><button type="button" class="sd-h" aria-expanded="false"><span>What ages are involved?</span><em>Select</em></button><div class="sd-b" hidden><p>Pick every age range in your group.</p><div class="sd-chips" data-multi><button type="button" class="sd-chip" aria-pressed="false">0-6</button><button type="button" class="sd-chip" aria-pressed="false">7-12</button><button type="button" class="sd-chip" aria-pressed="false">13-18</button><button type="button" class="sd-chip" aria-pressed="false">19-25</button><button type="button" class="sd-chip" aria-pressed="false">26-34</button><button type="button" class="sd-chip" aria-pressed="false">35-44</button><button type="button" class="sd-chip" aria-pressed="false">45-54</button><button type="button" class="sd-chip" aria-pressed="false">55-64</button><button type="button" class="sd-chip" aria-pressed="false">65-79</button><button type="button" class="sd-chip" aria-pressed="false">80+</button></div></div></div><div class="sd-q"><button type="button" class="sd-h" aria-expanded="false"><span>What’s your budget for this?</span><em>Set</em></button><div class="sd-b" hidden><p>Move the slider to set your budget.</p><div class="sd-vals"><span id="sd-lo">Free</span><span id="sd-hi">$2,000</span></div><div class="sd-range"><i id="sd-fill"></i><input type="range" id="sd-min" min="0" max="2000" step="50" value="0" aria-label="Lowest budget"><input type="range" id="sd-max" min="0" max="2000" step="50" value="2000" aria-label="Highest budget"></div></div></div><div class="sd-q"><button type="button" class="sd-h" aria-expanded="false"><span>When would you like to do this?</span><em>Choose</em></button><div class="sd-b" hidden><p>Choose a date or a range of dates, or let us know you’re flexible.</p><div class="sd-chips"><button type="button" class="sd-chip" id="sd-flex" aria-pressed="false">I’m flexible</button></div><div class="sd-cal"><div class="sd-ch"><button type="button" id="sd-prev" aria-label="Previous month">&#8249;</button><b id="sd-month"></b><button type="button" id="sd-next" aria-label="Next month">&#8250;</button></div><div class="sd-grid" id="sd-days"></div></div></div></div><div class="sd-q"><button type="button" class="sd-h" aria-expanded="false"><span>Where will this happen?</span><em>Add</em></button><div class="sd-b" hidden><div class="sd-search"><svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="11" cy="11" r="7"/><path d="M20 20l-4-4"/></svg><input type="text" placeholder="Search for a city or place" aria-label="Search for a city or place"></div></div></div><div class="sd-q"><button type="button" class="sd-h" aria-expanded="false"><span>Anything else we should keep in mind?</span><em>Optional</em></button><div class="sd-b" hidden><p>Tell the expert about anything important, like health concerns or food restrictions.</p><textarea id="sd-note" maxlength="2000" aria-label="Anything else" placeholder="e.g. 'I am lactose intolerant,' 'My kids are allergic to peanuts,' 'Some of us can't swim'..."></textarea><div class="sd-count"><span id="sd-n">0</span> / 2000</div></div></div>
+<p class="sd-msg" id="sd-msg" role="status"></p>
+<button type="submit" class="sd-send">Share details</button>
+</form></div></div><script>(function(){
+var $=function(i){return document.getElementById(i)},o=$('sd'),all=function(s){return [].slice.call(o.querySelectorAll(s))};
+function show(on){o.hidden=!on;document.body.style.overflow=on?'hidden':'';}
+function note(t){var m=$('sd-msg');m.textContent=t;m.classList.add('on');m.scrollIntoView({block:'nearest'});}
+document.querySelectorAll('[data-share]').forEach(function(b){b.addEventListener('click',function(){show(true)})});
+o.querySelector('.sd-x').addEventListener('click',function(){show(false)});
+o.addEventListener('click',function(e){if(e.target===o)show(false)});
+document.addEventListener('keydown',function(e){if(e.key==='Escape'&&!o.hidden)show(false)});
+all('.sd-h').forEach(function(h){h.addEventListener('click',function(){var b=h.nextElementSibling;b.hidden=!b.hidden;h.setAttribute('aria-expanded',!b.hidden)})});
+all('[data-single],[data-multi]').forEach(function(g){g.addEventListener('click',function(e){var c=e.target.closest('.sd-chip');if(!c)return;var was=c.getAttribute('aria-pressed')==='true';
+ if(g.hasAttribute('data-single'))[].forEach.call(g.children,function(x){x.setAttribute('aria-pressed','false')});c.setAttribute('aria-pressed',!was)})});
+var lo=$('sd-min'),hi=$('sd-max'),money=function(v){return v==0?'Free':'$'+Number(v).toLocaleString('en-US')};
+function budget(e){if(+lo.value>+hi.value){if(e&&e.target===lo)lo.value=hi.value;else hi.value=lo.value}
+ $('sd-lo').textContent=money(lo.value);$('sd-hi').textContent=money(hi.value);$('sd-fill').style.left=lo.value/20+'%';$('sd-fill').style.right=(100-hi.value/20)+'%'}
+lo.addEventListener('input',budget);hi.addEventListener('input',budget);
+var now=new Date(),today=new Date(now.getFullYear(),now.getMonth(),now.getDate()),view=new Date(today.getFullYear(),today.getMonth(),1),a=null,b=null,flex=$('sd-flex');
+function cal(){var y=view.getFullYear(),m=view.getMonth(),g=$('sd-days');g.innerHTML='';
+ $('sd-month').textContent=view.toLocaleDateString('en-US',{month:'long',year:'numeric'});
+ $('sd-prev').disabled=view<=today;
+ ['SUN','MON','TUE','WED','THU','FRI','SAT'].forEach(function(d){var s=document.createElement('span');s.textContent=d;g.appendChild(s)});
+ for(var i=0;i<view.getDay();i++)g.appendChild(document.createElement('span'));
+ var n=new Date(y,m+1,0).getDate();
+ for(var d=1;d<=n;d++){(function(dt){var x=document.createElement('button');x.type='button';x.textContent=dt.getDate();x.disabled=dt<today;
+  if((a&&+dt===+a)||(b&&+dt===+b))x.className='end';else if(a&&b&&dt>a&&dt<b)x.className='in';
+  x.addEventListener('click',function(){flex.setAttribute('aria-pressed','false');if(!a||b||dt<a){a=dt;b=null}else if(+dt!==+a){b=dt}cal()});
+  g.appendChild(x)})(new Date(y,m,d))}}
+$('sd-prev').addEventListener('click',function(){view.setMonth(view.getMonth()-1);cal()});
+$('sd-next').addEventListener('click',function(){view.setMonth(view.getMonth()+1);cal()});
+flex.addEventListener('click',function(){var on=flex.getAttribute('aria-pressed')!=='true';flex.setAttribute('aria-pressed',on);if(on){a=b=null;cal()}});
+cal();
+$('sd-note').addEventListener('input',function(){$('sd-n').textContent=this.value.length});
+$('sd-signin').addEventListener('click',function(){note('Demo only. In the live planner this opens the sign in screen.')});
+$('sd-form').addEventListener('submit',function(e){e.preventDefault();note('Demo only. Nothing is sent. In the live planner your answers go to Explorabout by email.')});
+})();</script></body>
 </html>
